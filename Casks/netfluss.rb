@@ -1,6 +1,6 @@
 cask "netfluss" do
-  version "2.7.2"
-  sha256 "d805fb01a62d73171b54bce21f2853c9655817af87495e97c5006cdc048417e8"
+  version "2.8"
+  sha256 "8c800b55f31822502ffaa8fe69d7c73e061b60adc5f455f53313dee57ad3faab"
 
   url "https://github.com/rana-gmbh/NetFluss/releases/download/v#{version}/NetFluss-#{version}.zip"
   name "NetFluss"
